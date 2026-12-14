@@ -31,7 +31,7 @@ Star ⭐ the codebase repositories below:
 | --- | :----------------------------------------------: | ------------------------- | --------------------------------------------- |
 | 1   |    [\_lib](https://github.com/expo-cbt/_lib)     | Shared Docs & Assets      | ---                                           |
 | 2   |      [web](https://github.com/expo-cbt/web)      | Frontend WebApp           | `TypeScript` `React` `Next`                   |
-| 3   |      [api](https://github.com/expo-cbt/api)      | Backend Web Service API   | `C#` `.NET` `PostgreSQL`                      |
+| 3   |      [api](https://github.com/expo-cbt/api)      | Backend API   | `C#` `.NET` `PostgreSQL`                      |
 | 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ELT Data Pipeline         | `Python` `Django`                             |
 | 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook          | `Python`                                      |
 | 6   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Lecture Management Studio | `TypeScript` `Next` `Golang` `PostgreSQL`     |
