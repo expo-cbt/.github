@@ -1,17 +1,19 @@
 # ExpoCBT
 
-#### Open-source CBT WebApp & Data Pipeline 
+#### Open-source CBT WebApp & Data Pipeline
 
 > Department of Computer Science & Engineering, Obafemi Awolowo University (OAU)
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
 ![C#](https://img.shields.io/badge/C%23-13.x-239120.svg)
+![Go](https://img.shields.io/badge/Go-1.27.x-00ADD8.svg)
 
 ## Contributor Guide
 
 <!-- - Subscribe to [@2gbeh](https://youtube.com/@2gbeh) **YouTube Channel** for the weekly `#build-in-public` training
 - Follow [@2gbeh](https://tiktok.com/@2gbeh) on **TikTok** for the weekly mentorship/Q&A session -->
+
 - Follow [@2gbeh](https://x.com/@2gbeh) on **Twitter/X** for Weekly Q&A Session [Northwind AI Podcast](https://podcast.northwindai.org)
 - Follow [/2gbeh](https://github.com/2gbeh) and [/expo-cbt](https://github.com/expo-cbt) organization on **GitHub**
 - Send your GitHub Email to [2348169960927](https://wa.me/2348169960927?text=Hello%20webmaster%2C%20I%27ve%20completed%20the%20ExpoCBT%20open-source%20contributor%20guide%20%F0%9F%A4%93) on WhatsApp
@@ -25,12 +27,12 @@
 
 Star ⭐ the codebase repositories below:
 
-| #   |                    Repository                    | Description             | Tech Stack                                    |
-| --- | :----------------------------------------------: | ----------------------- | --------------------------------------------- |
-| 1   |    [\_lib](https://github.com/expo-cbt/_lib)     | Shared Docs & Assets    | ---                                           |
-| 2   |      [api](https://github.com/expo-cbt/api)      | Backend Web Service API | `C#` `.NET` `PostgreSQL` `Azure`          |
-| 3   |      [web](https://github.com/expo-cbt/web)      | Frontend WebApp         | `TypeScript` `React` `Next`                   |
-| 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ETL Data Pipeline           | `Python` `Django`                             |
-| 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook        | `Python`                                      |
-| 6   |      [expo-lms](https://github.com/expo-cbt/expo-lms)      | Lecture Management Studio      |`TypeScript` `Golang` `PostgreSQL`  |
-| 7   |      [app](https://github.com/expo-cbt/app)      | Administrator App       | `TypeScript` `React Native` `Expo` `Firebase` |
+| #   |                    Repository                    | Description               | Tech Stack                                    |
+| --- | :----------------------------------------------: | ------------------------- | --------------------------------------------- |
+| 1   |    [\_lib](https://github.com/expo-cbt/_lib)     | Shared Docs & Assets      | ---                                           |
+| 2   |      [web](https://github.com/expo-cbt/web)      | Frontend WebApp           | `TypeScript` `React` `Next`                   |
+| 3   |      [api](https://github.com/expo-cbt/api)      | Backend Web Service API   | `C#` `.NET` `PostgreSQL`                      |
+| 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ELT Data Pipeline         | `Python` `Django`                             |
+| 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook          | `Python`                                      |
+| 6   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Lecture Management Studio | `TypeScript` `Next` `Golang` `PostgreSQL`     |
+| 7   |      [app](https://github.com/expo-cbt/app)      | Administrator App         | `TypeScript` `React Native` `Expo` `Firebase` |
