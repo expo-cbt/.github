@@ -27,12 +27,12 @@
 
 Star ⭐ the codebase repositories below:
 
-| #   |                    Repository                    | Description               | Tech Stack                                    |
-| --- | :----------------------------------------------: | ------------------------- | --------------------------------------------- |
-| 1   |    [\_lib](https://github.com/expo-cbt/_lib)     | Shared Docs & Assets      | ---                                           |
-| 2   |      [web](https://github.com/expo-cbt/web)      | Frontend WebApp           | `TypeScript` `React` `Next`                   |
-| 3   |      [api](https://github.com/expo-cbt/api)      | Backend API   | `C#` `.NET` `PostgreSQL`                      |
-| 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ELT Data Pipeline         | `Python` `Django`                             |
-| 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook          | `Python`                                      |
-| 6   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Lecture Management Studio | `TypeScript` `Next` `Golang` `PostgreSQL`     |
-| 7   |      [app](https://github.com/expo-cbt/app)      | Administrator App         | `TypeScript` `React Native` `Expo` `Firebase` |
+| #   |                    Repository                    | Description                | Tech Stack                                                         |
+| --- | :----------------------------------------------: | -------------------------- | ------------------------------------------------------------------ |
+| 1   |    [\_lib](https://github.com/expo-cbt/_lib)     | Shared Docs & Assets       | ---                                                                |
+| 2   |      [web](https://github.com/expo-cbt/web)      | Frontend WebApp            | `TypeScript` `React` `Next`                                        |
+| 3   |      [api](https://github.com/expo-cbt/api)      | Backend API                | `C#` `.NET` `PostgreSQL` `Azure`                                   |
+| 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ELT Data Pipeline          | `Python` `Django` `PostgreSQL`                                     |
+| 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook           | `Python` `Joblib` `Kaggle`                                         |
+| 6   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Learning Management System | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
+| 7   | [expo-ehr](https://github.com/expo-cbt/expo-ehr) | Electronic Health Record   | `TypeScript` `React Native` `Expo` `Python` `FastAPI` `PostgreSQL` |
