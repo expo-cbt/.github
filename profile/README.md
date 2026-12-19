@@ -4,8 +4,8 @@
 
 > Department of Computer Science & Engineering, Obafemi Awolowo University (OAU)
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-007ACC.svg)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg)
 ![C#](https://img.shields.io/badge/C%23-13.x-239120.svg)
 ![Go](https://img.shields.io/badge/Go-1.27.x-00ADD8.svg)
 
@@ -34,5 +34,6 @@ Star ⭐ the codebase repositories below:
 | 3   |      [api](https://github.com/expo-cbt/api)      | Backend API                | `C#` `.NET` `PostgreSQL` `Azure`                                   |
 | 4   | [pipeline](https://github.com/expo-cbt/pipeline) | ELT Data Pipeline          | `Python` `Django` `PostgreSQL`                                     |
 | 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook           | `Python` `Joblib` `Kaggle`                                         |
-| 6   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Learning Management System | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
-| 7   | [expo-ehr](https://github.com/expo-cbt/expo-ehr) | Electronic Health Record   | `TypeScript` `React Native` `Expo` `Python` `FastAPI` `PostgreSQL` |
+| 6   | [expo-ats](https://github.com/expo-cbt/expo-ats) | Applicant Tracking System  | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
+| 7   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Learning Management System | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
+| 8   | [expo-ehr](https://github.com/expo-cbt/expo-ehr) | Electronic Health Record   | `TypeScript` `React Native` `Expo` `Python` `FastAPI` `PostgreSQL` |
