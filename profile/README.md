@@ -36,4 +36,4 @@ Star ⭐ the codebase repositories below:
 | 5   | [notebook](https://github.com/expo-cbt/notebook) | Jupyter Notebook           | `Python` `Joblib` `Kaggle`                                         |
 | 6   | [expo-ats](https://github.com/expo-cbt/expo-ats) | Applicant Tracking System  | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
 | 7   | [expo-lms](https://github.com/expo-cbt/expo-lms) | Learning Management System | `TypeScript` `React` `Next` `Golang` `PostgreSQL`                  |
-| 8   | [expo-ehr](https://github.com/expo-cbt/expo-ehr) | Electronic Health Record   | `TypeScript` `React Native` `Expo` `Python` `FastAPI` `PostgreSQL` |
+| 8   | [expo-ehr](https://github.com/expo-cbt/expo-ehr) | Electronic Health Record   | `TypeScript` `React Native` `Expo` `Firebase`                      |
